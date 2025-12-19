@@ -1,0 +1,22 @@
+# Source files
+src/
+tests/
+examples.ts
+
+# Config files
+tsconfig.json
+vitest.config.ts
+
+# Development
+node_modules/
+coverage/
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
