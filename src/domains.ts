@@ -1,10 +1,10 @@
-import type { GetMailer } from './client';
+import type { GetMailer } from './client.js';
 import type {
   Domain,
   DomainListResponse,
   AddDomainRequest,
   VerifyDomainRequest,
-} from './types';
+} from './types.js';
 
 /**
  * Domain operations

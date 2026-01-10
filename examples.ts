@@ -164,7 +164,7 @@ async function setupWebhooks() {
   const webhook = await client.webhooks.create({
     name: 'Email Events',
     url: 'https://example.com/webhooks/getmailer',
-    events: ['SENT', 'DELIVERED', 'BOUNCED', 'COMPLAINED', 'OPENED', 'CLICKED'],
+    events: ['SENT', 'DELIVERED', 'OPENED', 'CLICKED', 'BOUNCED', 'COMPLAINED', 'FAILED'],
   });
 
   console.log('Webhook created:', webhook.id);

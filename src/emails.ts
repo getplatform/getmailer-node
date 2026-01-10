@@ -1,4 +1,4 @@
-import type { GetMailer } from './client';
+import type { GetMailer } from './client.js';
 import type {
   SendEmailRequest,
   SendTemplateEmailRequest,
@@ -10,7 +10,9 @@ import type {
   BatchListResponse,
   Batch,
   ListParams,
-} from './types';
+  SimulateEventRequest,
+  SimulateEventResponse,
+} from './types.js';
 
 /**
  * Email operations
@@ -83,6 +85,39 @@ export class Emails {
   async cancelBatch(batchId: string): Promise<{ success: boolean }> {
     return this.client.request<{ success: boolean }>('DELETE', `/api/batch`, {
       query: { id: batchId },
+    });
+  }
+
+  /**
+   * Simulate an event for a test mode email
+   *
+   * Use this to test your webhook integrations without sending real emails.
+   * Only works for emails sent with testMode: true.
+   *
+   * @example
+   * ```ts
+   * // Send a test email
+   * const email = await mailer.emails.send({
+   *   from: 'sender@example.com',
+   *   to: 'recipient@example.com',
+   *   subject: 'Test',
+   *   html: '<p>Test</p>',
+   *   testMode: true,
+   * });
+   *
+   * // Simulate delivery event (triggers webhook)
+   * await mailer.emails.simulate(email.id, { event: 'delivered' });
+   *
+   * // Simulate open event
+   * await mailer.emails.simulate(email.id, { event: 'opened' });
+   *
+   * // Simulate click event
+   * await mailer.emails.simulate(email.id, { event: 'clicked' });
+   * ```
+   */
+  async simulate(emailId: string, request: SimulateEventRequest): Promise<SimulateEventResponse> {
+    return this.client.request<SimulateEventResponse>('POST', `/api/emails/${emailId}/simulate`, {
+      body: request,
     });
   }
 }

@@ -1,10 +1,10 @@
-import type { GetMailer } from './client';
+import type { GetMailer } from './client.js';
 import type {
   Webhook,
   WebhookListResponse,
   CreateWebhookRequest,
   UpdateWebhookRequest,
-} from './types';
+} from './types.js';
 
 /**
  * Webhook operations

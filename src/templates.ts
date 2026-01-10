@@ -1,11 +1,11 @@
-import type { GetMailer } from './client';
+import type { GetMailer } from './client.js';
 import type {
   Template,
   TemplateListResponse,
   CreateTemplateRequest,
   UpdateTemplateRequest,
   ListParams,
-} from './types';
+} from './types.js';
 
 /**
  * Template operations

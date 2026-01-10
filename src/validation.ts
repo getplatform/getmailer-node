@@ -1,5 +1,5 @@
-import type { GetMailer } from './client';
-import type { ValidationResponse, BatchValidationResponse } from './types';
+import type { GetMailer } from './client.js';
+import type { ValidationResponse, BatchValidationResponse } from './types.js';
 
 /**
  * Email validation operations

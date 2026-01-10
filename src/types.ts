@@ -475,6 +475,29 @@ export interface BatchValidationResponse {
 }
 
 /**
+ * Simulatable email events for test mode
+ */
+export type SimulatableEvent = 'delivered' | 'opened' | 'clicked' | 'bounced' | 'complained';
+
+/**
+ * Simulate event request
+ */
+export interface SimulateEventRequest {
+  /** The event to simulate */
+  event: SimulatableEvent;
+}
+
+/**
+ * Simulate event response
+ */
+export interface SimulateEventResponse {
+  success: boolean;
+  emailId: string;
+  event: SimulatableEvent;
+  message: string;
+}
+
+/**
  * List query parameters
  */
 export interface ListParams {

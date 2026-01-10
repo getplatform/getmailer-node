@@ -1,5 +1,5 @@
 // Main exports
-export { GetMailer } from './client';
+export { GetMailer } from './client.js';
 
 // Type exports
 export type {
@@ -41,7 +41,10 @@ export type {
   BatchValidationResponse,
   ListParams,
   ContactListParams,
-} from './types';
+  SimulatableEvent,
+  SimulateEventRequest,
+  SimulateEventResponse,
+} from './types.js';
 
 // Error exports
 export {
@@ -52,12 +55,12 @@ export {
   NotFoundError,
   ServerError,
   NetworkError,
-} from './errors';
+} from './errors.js';
 
 // Resource class exports (for advanced usage)
-export { Emails } from './emails';
-export { Domains } from './domains';
-export { Templates } from './templates';
-export { Audiences, AudienceContacts } from './audiences';
-export { Webhooks } from './webhooks';
-export { Validation } from './validation';
+export { Emails } from './emails.js';
+export { Domains } from './domains.js';
+export { Templates } from './templates.js';
+export { Audiences, AudienceContacts } from './audiences.js';
+export { Webhooks } from './webhooks.js';
+export { Validation } from './validation.js';

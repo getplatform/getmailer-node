@@ -1,4 +1,4 @@
-import type { GetMailerConfig } from './types';
+import type { GetMailerConfig } from './types.js';
 import {
   GetMailerError,
   AuthenticationError,
@@ -7,13 +7,13 @@ import {
   NotFoundError,
   ServerError,
   NetworkError,
-} from './errors';
-import { Emails } from './emails';
-import { Domains } from './domains';
-import { Templates } from './templates';
-import { Audiences } from './audiences';
-import { Webhooks } from './webhooks';
-import { Validation } from './validation';
+} from './errors.js';
+import { Emails } from './emails.js';
+import { Domains } from './domains.js';
+import { Templates } from './templates.js';
+import { Audiences } from './audiences.js';
+import { Webhooks } from './webhooks.js';
+import { Validation } from './validation.js';
 
 /**
  * GetMailer API Client

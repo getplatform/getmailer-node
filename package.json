@@ -1,15 +1,15 @@
 {
   "name": "getmailer",
-  "version": "2.0.3",
+  "version": "2.0.6",
   "description": "Official Node.js SDK for GetMailer - Modern email delivery for developers",
+  "type": "module",
   "main": "./dist/index.js",
-  "module": "./dist/index.mjs",
   "types": "./dist/index.d.ts",
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
-      "import": "./dist/index.mjs",
-      "require": "./dist/index.js"
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
     }
   },
   "files": [
@@ -17,11 +17,8 @@
     "README.md"
   ],
   "scripts": {
-    "build": "tsup src/index.ts --format cjs,esm --dts --clean",
-    "dev": "tsup src/index.ts --format cjs,esm --dts --watch",
-    "test": "vitest run",
-    "test:watch": "vitest",
-    "prepublishOnly": "npm run build",
+    "build": "tsc",
+    "dev": "tsc --watch",
     "typecheck": "tsc --noEmit"
   },
   "keywords": [
@@ -39,11 +36,11 @@
   "license": "MIT",
   "homepage": "https://getmailer.co",
   "bugs": {
-    "url": "https://github.com/getmailer/getmailer/issues"
+    "url": "https://github.com/getplatform/getmailer/issues"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/getmailer/getmailer.git",
+    "url": "https://github.com/getplatform/getmailer.git",
     "directory": "packages/sdk-node"
   },
   "engines": {
@@ -51,8 +48,6 @@
   },
   "devDependencies": {
     "@types/node": "^20.11.5",
-    "tsup": "^8.0.1",
-    "typescript": "^5.3.3",
-    "vitest": "^3.2.4"
+    "typescript": "^5.3.3"
   }
 }

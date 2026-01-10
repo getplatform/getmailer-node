@@ -1,4 +1,4 @@
-import type { GetMailer } from './client';
+import type { GetMailer } from './client.js';
 import type {
   Audience,
   AudienceListResponse,
@@ -11,7 +11,7 @@ import type {
   RemoveContactsRequest,
   ListParams,
   ContactListParams,
-} from './types';
+} from './types.js';
 
 /**
  * Audience contact operations

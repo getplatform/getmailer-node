@@ -389,5 +389,5 @@ MIT
 ## Support
 
 For issues and questions:
-- GitHub Issues: https://github.com/getmailer/getmailer/issues
+- GitHub Issues: https://github.com/getplatform/getmailer/issues
 - Documentation: https://docs.getmailer.com
